@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/36575128/README.1.md)
+
 # Rede Corporativa Epsa — Cisco Packet Tracer
 
 Projeto de rede interna para uma pequena empresa com três setores (RH, Vendas e Financeiro), montado no Cisco Packet Tracer. Combina rede cabeada e Wi-Fi, com servidor central de DHCP e DNS.
